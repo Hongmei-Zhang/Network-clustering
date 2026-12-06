@@ -9,19 +9,19 @@ In ClustNetworksMeanAndPrecisionExample.R, we give an example to demonstrate the
 <table>
   <tr>
     <td>
-      <img src="Figures/ChainGraphG1.png" width="300">
+      <img src="Figures/ChainGraphG1.png" width="260">
         <br>
   <em>Figure 1. Chain graph with 9 edges.</em>
     </td>
     <td>
-      <img src="Figures/ChainGraphG2.png" width="300">
+      <img src="Figures/ChainGraphG2.png" width="260">
             <br>
   <em>Figure 2. Chain graph with 7 edges.</em>
     </td>
     <td>
-      <img src="Figures/RandomGraphG3.png" width="300">
+      <img src="Figures/RandomGraphG3.png" width="260">
             <br>
-  <em>Figure 1. Random graph with 10 edges.</em>
+  <em>Figure 3. Random graph with 10 edges.</em>
     </td>
   </tr>
 </table>
